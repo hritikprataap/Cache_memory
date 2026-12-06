@@ -1,0 +1,5 @@
+read_verilog rtl/cache_controller.v rtl/cache_memory.v rtl/main_memory.v rtl/top.v
+synth -top top -noabc
+check -assert
+stat
+write_verilog -noattr synthesis/top.netlist.v

@@ -1,0 +1,5 @@
+/build/
+/waveforms/*.vcd
+/synthesis/synthesis_report.txt
+/synthesis/*.netlist.v
+/Makefile.local
